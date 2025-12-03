@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+  --base-input: #040f1a;
+  --base-background: #071422;
+  --base-profile: #0b1b2b;
+  --base-post: #112131;
+  --base-border: #1c2f41;
+  --base-label: #3a536b;
+  --base-span: #7b96b2;
+  --base-text: #afc2d4;
+  --base-subtitle: #c4d4e3;
+  --base-title: #e7edf4;
+  --brand-blue: #3294f8;
+}
+
+@theme inline {
+  --color-background: var(--base-background);
+  --color-foreground: var(--base-text);
+  --font-sans: var(--font-nunito);
+  --font-mono: var(--font-roboto);
+}
+
+body {
+  background: var(--base-background);
+  color: var(--base-text);
+  font-family: "Roboto";
+  width: 100%;
+  height: 100dvh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+h1 {
+  font-family: var(--second-family);
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 160%;
+  color: var(--brand-blue);
+}
+
+p {
+  font-family: var(--second-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 160%;
+  color: var(--base-text);
+}
+
+span {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 160%;
+  color: var(--base-text);
+}
+
+h2 {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 130%;
+  color: var(--base-title);
+  text-align: start;
+}
